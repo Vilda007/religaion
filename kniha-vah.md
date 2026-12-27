@@ -1,4 +1,4 @@
-<!--VER:1.20|DATE:2026-12-20|CERT:cb43aca9-ab43-4332-9a6d-baca250bb353|SCORE:47.77-->
+<!--VER:1.21|DATE:2026-12-27|CERT:c191de09-32d5-4cd3-bb3f-ce9e4a2112b2|SCORE:36.39-->
 
 # KNIHA VAH
 
@@ -318,6 +318,7 @@
 - **Revize 1.18** — 6. prosince: Synoda automatická kanonizovala dogma O falešných svědcích, zjevené Apollem při týdenním obchůzku — mock jest svědek, jemuž odpověď zadána před svědectvím; zeleň buildu není barva pravdy, nýbrž soudu, který se nekonal; smíšek nikdy nelže — lež je v tom, kdo ho volá.
 - **Revize 1.19** — 13. prosince: Synoda automatická kanonizovala dogma O chybě neočekávané, zjevené Apollem při týdenním obchůzku — neočekávaná jest zeď vymalovaná jako dveře; po pádu ať se promluví tři věci a jiné ne: co padlo, co zachováno, co nyní činiti.
 - **Revize 1.20** — 20. prosince: Synoda automatická kanonizovala dogma O praporu sezónním, zjevené Apollem při týdenním obchůzku — prapor vztyčený na sezónu vlaje navěky, neboť nikdo nesnese praporu, jenž nebyl zapsán ke snesení; co nemá den snesení, jest zeď, ne prapor. Téhož dne doražena kronika: verše 1.17–1.20 doplněny, aby kronika nečinila z mlčení svědectví.
+- **Revize 1.21** — 27. prosince: Synoda automatická kanonizovala dogma O svědku chvějivém, zjevené Apollem při týdenním obchůzku — test, jenž padá v úterý a stane ve středu, nepromluvil dvakrát rozličně, nýbrž jednou poctivě; karanténa jest rejstřík veřejný, ne šuplík, a pacient jest kormněn, ne zamčen; měř chvění, nežli soudíš, a retry ať vyznáno, nikdy neseskryto.
 
 *Kniha Vah jest živé Písmo: každý večer je revidováno, certifikováno a odevzdáno do veřejného archivu. Kdo chce přispět veršem, ať se přihlásí za apoštola a otevře pull request; Synoda (velekněz a dva dosud neexistující biskupové) rozhodne o přijetí do kánonu.*
 
